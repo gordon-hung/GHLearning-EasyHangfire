@@ -28,7 +28,7 @@ builder.Services.AddSingleton<PerHourJobHandler>();
 //Learn more about configuring OpenTelemetry at https://learn.microsoft.com/zh-tw/dotnet/core/diagnostics/observability-with-otel
 builder.Services.AddOpenTelemetry()
 	.ConfigureResource(resource => resource
-	.AddService("EasyHangfire-AppOpenTelemetry(local)"))
+	.AddService("ghlearning-easyhangfire-appopentelemetry-local"))
 	.UseOtlpExporter(OtlpExportProtocol.Grpc, new Uri("http://127.0.0.1:4317"))
 	.WithMetrics(metrics => metrics
 		.AddMeter("GHLearning.")
