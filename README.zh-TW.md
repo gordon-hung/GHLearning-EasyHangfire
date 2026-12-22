@@ -1,6 +1,6 @@
 # ghlearning-easyhangfire
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easyhangfire/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyhangfire/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easyhangfire)
+[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easyhangfire/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyhangfire/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easyhangfire) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easyhangfire/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easyhangfire)
 
 [English](README.md) | **繁體中文**
 
@@ -73,8 +73,11 @@
 
 ```bash
 dotnet build
+dotnet test
 dotnet run --project src/GHLearning.EasyHangfire.AppRecurringJobs
 ```
+
+執行測試不需要外部服務：工作只存在記憶體儲存區，並停用 Seq、Sentry 與 OpenTelemetry 匯出。
 
 接著在應用程式顯示的網址開啟 `/hangfire`。
 

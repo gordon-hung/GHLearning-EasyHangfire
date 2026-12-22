@@ -1,6 +1,6 @@
 # ghlearning-easyhangfire
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easyhangfire/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyhangfire/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easyhangfire)
+[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easyhangfire/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyhangfire/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easyhangfire) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easyhangfire/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easyhangfire)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -73,8 +73,11 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download).
 
 ```bash
 dotnet build
+dotnet test
 dotnet run --project src/GHLearning.EasyHangfire.AppRecurringJobs
 ```
+
+The tests need no external service: jobs stay in the in-memory storage, and Seq, Sentry and the OpenTelemetry exporters are turned off.
 
 Then open `/hangfire` on the URL printed by the app.
 
