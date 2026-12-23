@@ -1,6 +1,0 @@
-@GHLearning.EasyHangfire.AppFireAndForgetJobs_HostAddress = http://localhost:5113
-
-GET {{GHLearning.EasyHangfire.AppFireAndForgetJobs_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<ItemGroup>
+		<PackageReference Include="coverlet.collector" Version="10.1.1">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="JunitXml.TestLogger" Version="8.1.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.1" />
+		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+		<PackageReference Include="NSubstitute" Version="6.2.0" />
+		<PackageReference Include="xunit" Version="2.9.3" />
+		<PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\src\GHLearning.HangfireSample.AppAuthorization\GHLearning.HangfireSample.AppAuthorization.csproj" />
+		<ProjectReference Include="..\..\src\GHLearning.HangfireSample.AppContinueJob\GHLearning.HangfireSample.AppContinueJob.csproj" />
+		<ProjectReference Include="..\..\src\GHLearning.HangfireSample.AppDelayedJobs\GHLearning.HangfireSample.AppDelayedJobs.csproj" />
+		<ProjectReference Include="..\..\src\GHLearning.HangfireSample.AppFireAndForgetJobs\GHLearning.HangfireSample.AppFireAndForgetJobs.csproj" />
+		<ProjectReference Include="..\..\src\GHLearning.HangfireSample.AppOpenTelemetry\GHLearning.HangfireSample.AppOpenTelemetry.csproj" />
+		<ProjectReference Include="..\..\src\GHLearning.HangfireSample.AppRecurringJobs\GHLearning.HangfireSample.AppRecurringJobs.csproj" />
+		<ProjectReference Include="..\..\src\GHLearning.HangfireSample.AppSentry\GHLearning.HangfireSample.AppSentry.csproj" />
+	</ItemGroup>
+
+</Project>
